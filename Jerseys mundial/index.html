@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo Mundial 2026</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            /* 🔙 Fondo con imagen + overlay oscuro */
+            background-image:
+                linear-gradient(rgba(15,23,42,0.92), rgba(15,23,42,0.96)),
+                url("https://ibero.mx/sites/default/files/prensaymultimedios/logo_fifa_2026_0.png");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            margin: 0;
+            padding: 20px;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            color: #38bdf8;
+            font-weight: 300;
+        }
+
+        .header-extra {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn-main {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 8px 16px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-main:hover {
+            background-color: #7dd3fc;
+        }
+
+        .hint {
+            margin: 0;
+            font-size: 14px;
+            color: #e5e7eb;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            border-radius: 12px;
+            overflow: hidden;
+            padding: 10px;
+            border: 1px solid #334155;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            background-color: #334155;
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 15px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 6px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 6px;
+        }
+
+        .btn:hover {
+            background-color: #7dd3fc;
+        }
+
+        /* 🔽 Filtros */
+        .filters {
+            max-width: 900px;
+            margin: 10px auto 10px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            color: #e5e5e5;
+            font-size: 14px;
+        }
+
+        .filters label {
+            opacity: 0.9;
+        }
+
+        .filters select {
+            padding: 6px 10px;
+            border-radius: 8px;
+            border: 1px solid #4b5563;
+            background-color: #020617;
+            color: #e5e5e5;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Catálogo Mundial 2026</h1>
+    <h2>Para pedidos escribe al <b>55-7667-5370</b></h2>
+
+    <!-- 🔵 Botón + mensaje de "ver más productos" -->
+    <div class="header-extra">
+        <a
+            class="btn-main"
+            href="https://www.yupoo.store/"
+            target="_blank"
+        >
+            Ver catálogo completo
+        </a>
+        <p class="hint">
+            Si quieres ver más modelos o nuevas llegadas, da clic en “Ver catálogo completo”.
+        </p>
+    </div>
+
+    <!-- 🔽 Filtros -->
+    <div class="filters">
+        <label for="countryFilter">Filtrar por país:</label>
+        <select id="countryFilter">
+            <option value="all">Todos</option>
+        </select>
+
+        <label for="modelFilter">Filtrar por modelo:</label>
+        <select id="modelFilter">
+            <option value="all">Todos</option>
+        </select>
+    </div>
+
+    <!-- 🔹 TODAS LAS CARDS DENTRO DE UN SOLO .grid -->
+    <div class="grid">
+
+        <!-- 🔹 ALEMANIA -->
+        <div class="card">
+            <img src="https://img5-cdn.yupoo.store/p/2025/11/10/3/c/3c20fd1d8663860d8e651928.jpg">
+            <div class="title">Alemania Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154744?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img5-cdn.yupoo.store/p/2025/10/28/5/1/51119de3a171614fb0226f30.jpg">
+            <div class="title">Alemania Local – Manga Larga Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154375?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img7-cdn.yupoo.store/p/2025/10/26/6/9/69043a855d9ceb5727efe250.jpg">
+            <div class="title">Alemania Local – Kit Niño</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154367?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img1-cdn.yupoo.store/25/08/13/3/5/3500aac01e3e68fb738afc67.webp">
+            <div class="title">Alemania Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1148938?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 ARABIA SAUDITA -->
+        <div class="card">
+            <img src="https://img4-cdn.yupoo.store/p/2025/11/21/a/0/a0a9bf315d383418788076a0.jpg">
+            <div class="title">Arabia Saudita Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157330?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 ARGELIA -->
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/p/2025/11/25/b/4/b4ee466e10e7eaf229ee8ac4.jpg">
+            <div class="title">Argelia Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157427?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/p/2025/11/19/c/1/c1edc8a42b5c5be9e6db96e0.jpg">
+            <div class="title">Argelia Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157274?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 ARGENTINA -->
+        <div class="card">
+            <img src="https://img1-cdn.yupoo.store/25/11/05/c/d/cd942fbf32b5b2e05dc2bd3b.jpg">
+            <div class="title">Argentina Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154609?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img3-cdn.yupoo.store/p/2025/11/07/9/1/919a52fba48e987faa6e5bf4.jpg">
+            <div class="title">Argentina Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154704?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img1-cdn.yupoo.store/p/2025/11/07/e/5/e5e03f75292a7df6181bcbf5.jpg">
+            <div class="title">Argentina Local – Manga Larga Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154710?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img2-cdn.yupoo.store/p/2025/11/17/5/9/5937340b4edffbaf58b2d80f.jpg">
+            <div class="title">Argentina Local – Kit Niño</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154863?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img7-cdn.yupoo.store/p/2025/11/21/3/2/3203aba5aba9adb450c066bc.jpg">
+            <div class="title">Argentina Portero Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157331?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 BÉLGICA -->
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/25/11/05/1/a/1a587e71a153db0dc735d1dc.jpg">
+            <div class="title">Bélgica Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154594?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img4-cdn.yupoo.store/p/2025/10/20/f/6/f62b966ecb4953c129ece324.jpg">
+            <div class="title">Bélgica Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1151005?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 CANADÁ -->
+        <div class="card">
+            <img src="https://img4-cdn.yupoo.store/p/2025/11/19/f/9/f95b8d8a9546c8e8b208bbb0.jpg">
+            <div class="title">Canadá Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157291?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 CHILE -->
+        <div class="card">
+            <img src="https://img7-cdn.yupoo.store/25/08/13/e/e/ee2436a04d53b3f2027c4517.webp">
+            <div class="title">Chile Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1148904?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 COLOMBIA -->
+        <div class="card">
+            <img src="https://img9-cdn.yupoo.store/p/2025/09/29/f/0/f0e6a1fcd9235cfdfec4be13.jpg">
+            <div class="title">Colombia Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1149572?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img1-cdn.yupoo.store/p/2025/09/21/a/b/ab76c2f8771a8de60f12717d.jpg">
+            <div class="title">Colombia Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1149397?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/p/2025/11/12/e/3/e3a6f2c8a4f0c8b1bcf0854b.jpg">
+            <div class="title">Colombia Local – Jugador Mujer</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154774?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img9-cdn.yupoo.store/25/11/06/2/f/2f7f548291926c8094aec49c.jpg">
+            <div class="title">Colombia Local – Kit Niño</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154699?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img9-cdn.yupoo.store/p/2025/10/26/2/3/23217edd66e5d20b6aa754e3.jpg">
+            <div class="title">Colombia Local – Kit Niño (Alt)</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154356?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/p/2025/11/20/0/d/0d2962304532556d4e087a4e.jpg">
+            <div class="title">Colombia Local – Manga Larga Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157313?uid=1&isSubCate=false&referrercate=92">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 COSTA RICA -->
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/25/11/30/1/9/195090682e733d1efcbdeaf8.jpg">
+            <div class="title">Costa Rica Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157552?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 EMIRATOS ARABES UNIDOS -->
+        <div class="card">
+            <img src="https://img1-cdn.yupoo.store/25/11/30/e/3/e3cc3d3716c56cf15f83cc28.jpg">
+            <div class="title">Emiratos Arabes Unidos Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157567?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 ESCOCIA -->
+        <div class="card">
+            <img src="https://img2-cdn.yupoo.store/p/2025/11/17/7/2/72d19db2549d4ad83d74731c.jpg">
+            <div class="title">Escocia Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154848?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img5-cdn.yupoo.store/p/2025/11/19/f/7/f7c26106eb12c7ae080ff856.jpg">
+            <div class="title">Escocia Local – Kit Niño</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157244?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 ESPAÑA -->
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/p/2025/11/17/1/d/1deecb5b19c0acbd5ae2b64b.jpg">
+            <div class="title">España Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154691?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img5-cdn.yupoo.store/p/2025/11/19/0/a/0ab8b62719f4ae5d9e3bf7d8.jpg">
+            <div class="title">España Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157280?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img5-cdn.yupoo.store/p/2025/11/22/e/a/ea0f552e147ac47b22689cdd.jpg">
+            <div class="title">España Local – Kit Niño</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157358?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img5-cdn.yupoo.store/p/2025/11/25/2/b/2be99853a8cdf580243da903.jpg">
+            <div class="title">España Local – Manga Larga Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157423?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/p/2025/11/21/3/d/3d4ce3f30ad5a02be106fe4c.jpg">
+            <div class="title">España Portero Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157333?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 ESTADOS UNIDOS -->
+        <div class="card">
+            <img src="https://img3-cdn.yupoo.store/p/2025/11/19/e/8/e8744038b94400c003c72fbc.jpg">
+            <div class="title">Estados Unidos Sede – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157292?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 GALES -->
+        <div class="card">
+            <img src="https://img7-cdn.yupoo.store/25/11/30/b/7/b77407548bbe1ae9bcf85a4d.jpg">
+            <div class="title">Gales Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157564?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 GRECIA -->
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/25/11/30/d/5/d521e42fd2676f8cf44a09cc.jpg">
+            <div class="title">Grecia Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157553?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 HUNGRÍA -->
+        <div class="card">
+            <img src="https://img4-cdn.yupoo.store/25/11/05/6/6/6679b703e3581283f039f033.jpg">
+            <div class="title">Hungría Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154577?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 IRLANDA DEL NORTE -->
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/p/2025/11/23/c/3/c369acc1a1fd2156e326dfb2.jpg">
+            <div class="title">Irlanda del Norte Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157408?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 IRLANDA -->
+        <div class="card">
+            <img src="https://img7-cdn.yupoo.store/p/2025/11/21/8/e/8e7e840cc8ac9d4354f8bb62.jpg">
+            <div class="title">Irlanda Tercera – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157334?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 ITALIA -->
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/p/2025/11/10/2/6/262896067429981fe50fca18.jpg">
+            <div class="title">Italia Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154742?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/25/11/05/0/6/061ab158c4be5ecffe40a870.jpg">
+            <div class="title">Italia Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154572?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/p/2025/10/26/c/1/c1d7f19f8d534571cdda7eba.jpg">
+            <div class="title">Italia Local – Kit Niño</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154348?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 JAPÓN -->
+        <div class="card">
+            <img src="https://img4-cdn.yupoo.store/25/11/06/9/d/9d5dc45d3f22fc9454b22601.jpg">
+            <div class="title">Japón Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154637?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img2-cdn.yupoo.store/p/2025/11/07/7/7/771e4a50481d69ab0e5d345b.jpg">
+            <div class="title">Japón Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154703?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img1-cdn.yupoo.store/p/2025/11/11/e/e/eed32d86945dc2e1390487e2.jpg">
+            <div class="title">Japón Local – Manga Larga Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154750?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 MÉXICO -->
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/p/2025/09/29/3/b/3be83d666193547736c633bb.jpg">
+            <div class="title">México Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1149574?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/p/2025/11/10/b/3/b3c4d0020dde09061cc86594.jpg">
+            <div class="title">México Local – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154746?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img7-cdn.yupoo.store/p/2025/10/26/6/a/6a61f9322bc9d7cd581606db.jpg">
+            <div class="title">México Local – Kit Niño</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154401?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img6-cdn.yupoo.store/p/2025/10/28/1/e/1edf03fc3ca4abed927e73c0.jpg">
+            <div class="title">México Local – Manga Larga Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154349?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/p/2025/11/19/d/9/d96d74ce4902a1b60f993816.jpg">
+            <div class="title">México Sede – Jugador Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157290?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 PERÚ -->
+        <div class="card">
+            <img src="https://img3-cdn.yupoo.store/25/11/30/7/9/793cbc22dad5f226925fc017.jpg">
+            <div class="title">Perú Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157545?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 QATAR -->
+        <div class="card">
+            <img src="https://img7-cdn.yupoo.store/25/11/30/6/a/6ae1e9dcd308370a901b8810.jpg">
+            <div class="title">Qatar Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157572?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 SUECIA -->
+        <div class="card">
+            <img src="https://img2-cdn.yupoo.store/25/11/30/b/5/b5f79898ea0d7cb4793a2b4e.jpg">
+            <div class="title">Suecia Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1157570?uid=1&isSubCate=false&referrercate=92" target="_blank">Ver fotos</a>
+        </div>
+
+        <!-- 🔹 VENEZUELA -->
+        <div class="card">
+            <img src="https://img8-cdn.yupoo.store/p/2025/11/17/f/8/f86bd818501ae6930c66617e.jpg">
+            <div class="title">Venezuela Local – Aficionado Adulto</div>
+            <a class="btn" href="https://www.yupoo.store/albums/1154847?uid=1" target="_blank">Ver fotos</a>
+        </div>
+
+    </div> <!-- 🔚 FIN .grid -->
+
+    <!-- 🔽 Script de filtros -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const COUNTRY_LIST = [
+                "Emiratos Arabes Unidos",
+                "Irlanda del Norte",
+                "Arabia Saudita",
+                "Estados Unidos",
+                "Costa Rica",
+                "Alemania",
+                "Argentina",
+                "Colombia",
+                "Hungría",
+                "Venezuela",
+                "Escocia",
+                "Canadá",
+                "Italia",
+                "México",
+                "Japón",
+                "Gales",
+                "Grecia",
+                "Perú",
+                "Qatar",
+                "Chile",
+                "Bélgica",
+                "Argelia",
+                "Irlanda",
+                "Suecia",
+                "España"
+            ].sort((a, b) => b.length - a.length); // para que "Irlanda del Norte" matchee antes que "Irlanda"
+
+            const cards = document.querySelectorAll(".card");
+            const countrySelect = document.getElementById("countryFilter");
+            const modelSelect = document.getElementById("modelFilter");
+
+            const countriesFound = new Set();
+            const modelsFound = new Set();
+
+            function detectCountry(titleText) {
+                const text = titleText.trim();
+                for (const country of COUNTRY_LIST) {
+                    if (text.startsWith(country)) {
+                        return country;
+                    }
+                }
+                return null;
+            }
+
+            function detectModel(titleText) {
+                let text = titleText;
+                // Primero intentamos con el guion largo "–"
+                let parts = text.split("–");
+                if (parts.length === 1) {
+                    // Si no hay "–", probamos con "-"
+                    parts = text.split("-");
+                }
+                let last = parts[parts.length - 1];
+                if (!last) return null;
+                return last.trim();
+            }
+
+            // Asignar data-country y data-model a cada card
+            cards.forEach(card => {
+                const titleEl = card.querySelector(".title");
+                if (!titleEl) return;
+                const titleText = titleEl.textContent || "";
+
+                const country = detectCountry(titleText);
+                if (country) {
+                    card.dataset.country = country;
+                    countriesFound.add(country);
+                }
+
+                const model = detectModel(titleText);
+                if (model) {
+                    card.dataset.model = model;
+                    modelsFound.add(model);
+                }
+            });
+
+            // Rellenar select de países
+            Array.from(countriesFound)
+                .sort((a, b) => a.localeCompare(b, "es"))
+                .forEach(country => {
+                    const opt = document.createElement("option");
+                    opt.value = country;
+                    opt.textContent = country;
+                    countrySelect.appendChild(opt);
+                });
+
+            // Rellenar select de modelos
+            Array.from(modelsFound)
+                .sort((a, b) => a.localeCompare(b, "es"))
+                .forEach(model => {
+                    const opt = document.createElement("option");
+                    opt.value = model;
+                    opt.textContent = model;
+                    modelSelect.appendChild(opt);
+                });
+
+            function applyFilters() {
+                const countryValue = countrySelect.value;
+                const modelValue = modelSelect.value;
+
+                cards.forEach(card => {
+                    const c = card.dataset.country;
+                    const m = card.dataset.model;
+
+                    const matchCountry = (countryValue === "all" || !c || c === countryValue);
+                    const matchModel = (modelValue === "all" || !m || m === modelValue);
+
+                    if (matchCountry && matchModel) {
+                        card.style.display = "";
+                    } else {
+                        card.style.display = "none";
+                    }
+                });
+            }
+
+            // Listeners de cambio
+            countrySelect.addEventListener("change", applyFilters);
+            modelSelect.addEventListener("change", applyFilters);
+        });
+    </script>
+
+</body>
+</html>
